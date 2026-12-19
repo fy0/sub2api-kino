@@ -7,8 +7,7 @@ name: Sync upstream into klno
 # 要用有 workflow 权限的凭据在本地重做该步。同理，改了本文件也要手动推到 main——cron 跑的是 main 那份。
 
 on:
-  schedule:
-    - cron: '17 3 * * *' # UTC，每天一次
+  # Disabled in fork: only run manually when explicitly requested.
   workflow_dispatch:
     inputs:
       upstream_tag:
